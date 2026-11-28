@@ -1,30 +1,28 @@
-# Arreglos y Matrices en PSeInt
+# Traducción a Java 2 - Arreglos y Matrices
 
-Repositorio académico de ejercicios de práctica de arreglos unidimensionales y matrices del curso de Nivelación de Tecnologías de la Información de la Universidad Técnica de Machala (UTMACH).
+Técnicas de Programación · Nivelación de TI · UTMACH
 
-**Asignatura:** Técnicas de Programación  
-**Autor:** Eddy Santiago Samaniego González
+## Entrega oficial en Java
 
-## Objetivo
+10 ejercicios según el PDF del docente, disponibles en la carpeta [Java](Java/).
 
-Aplicar arreglos, matrices y ciclos repetitivos para almacenar, recorrer y procesar información.
+1. [Ingreso y visualización](Java/src/main/java/ejercicios/Ejercicio01.java)
+2. [Suma y promedio](Java/src/main/java/ejercicios/Ejercicio02.java)
+3. [Mayor y menor con posición](Java/src/main/java/ejercicios/Ejercicio03.java)
+4. [Pares e impares](Java/src/main/java/ejercicios/Ejercicio04.java)
+5. [Modificación del arreglo](Java/src/main/java/ejercicios/Ejercicio05.java)
+6. [Llenado de matriz 3 x 4](Java/src/main/java/ejercicios/Ejercicio06.java)
+7. [Suma de matriz 4 x 4](Java/src/main/java/ejercicios/Ejercicio07.java)
+8. [Diagonal principal](Java/src/main/java/ejercicios/Ejercicio08.java)
+9. [Mayor y menor de matriz](Java/src/main/java/ejercicios/Ejercicio09.java)
+10. [Matriz modificada](Java/src/main/java/ejercicios/Ejercicio10.java)
 
-## Arreglos unidimensionales
+## Abrir en Apache NetBeans
 
-1. [Acceso a un elemento del vector](Arreglos/01_EjemploVector.psc)
-2. [Registro de edades](Arreglos/02_RegistroEdades.psc)
-3. [Vector de frutas](Arreglos/03_VectorFrutas.psc)
-4. [Promedio de notas](Arreglos/04_PromedioNotas.psc)
-5. [Nombres en orden inverso](Arreglos/05_NombresOrdenInverso.psc)
+Descargar o clonar el repositorio. En NetBeans, elegir File > Open Project y seleccionar la carpeta Java (proyecto Maven, JDK 17 o superior). En Source Packages > ejercicios, seleccionar cada clase y usar Run File (Shift+F6). Todos los ejercicios usan Scanner y un método main independiente.
 
-## Matrices
+## Criterios de implementación
 
-6. [Acceso a un elemento de una matriz](Matrices/06_EjemploMatriz.psc)
-7. [Recorrido de filas y columnas](Matrices/07_RecorrerMatriz.psc)
-8. [Matriz de pupitres](Matrices/08_MatrizPupitres.psc)
+Índices desde 0. En caso de empate se informa la primera posición. El ejercicio 10 utiliza `numero + (fila * columna)` según el ejemplo del PDF. Los datos de matrices se interpretan como enteros.
 
-## Ejecución
-
-Abrir los archivos .psc en PSeInt con un perfil que utilice índices de arreglos y matrices desde 1. Ejecutar cada algoritmo e ingresar los datos solicitados cuando corresponda.
-
-Las soluciones son reconstrucciones y ejemplos de práctica; su ejecución en PSeInt queda pendiente de comprobación.
+Las carpetas de pseudocódigo anteriores se conservan como material de práctica adicional; no forman parte de la entrega oficial en Java.
