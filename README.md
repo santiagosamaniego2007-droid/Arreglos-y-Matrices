@@ -24,5 +24,3 @@ Descargar o clonar el repositorio. En NetBeans, elegir File > Open Project y sel
 ## Criterios de implementación
 
 Índices desde 0. En caso de empate se informa la primera posición. El ejercicio 10 utiliza `numero + (fila * columna)` según el ejemplo del PDF. Los datos de matrices se interpretan como enteros.
-
-Las carpetas de pseudocódigo anteriores se conservan como material de práctica adicional; no forman parte de la entrega oficial en Java.
